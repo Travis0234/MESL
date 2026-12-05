@@ -1,6 +1,6 @@
 # 🌐 MESL - 高端专线机场
 
-> **更新月日：1127**
+> **更新月日：1205**
 
 **[👉 点击此处：前往 MESL 官方注册地址](https://getmesl.com/#/register?code=zGyn2CCE)**
 
