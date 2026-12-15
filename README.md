@@ -21,12 +21,13 @@
 * **备用链接：** [MESL 备用](https://in.mesl.cloud/#/register?code=zGyn2CCE)
 * **我的邀请码：** [https://getmesl.com/#/register?code=zGyn2CCE](https://getmesl.com/#/register?code=zGyn2CCE)
 * **行业地位：** **专线接入**，**高端**定位，**不在 TG 宣传**，**质量不错**，**现在很少被攻击**，**稳定性不错**。
-* **博客评测：** [MESL 高端专线机场](https://travisblog.qzz.io/article/mesl-review)
+* 🎁 最新优惠码与测速见博客评测：[MESL 高端专线机场](https://travisblog.qzz.io/article/mesl-review)
 
 ---
 
 ### ⚡ 技术规格与优势
 * **专线线路：** **专线接入**，高端定位。
+* **协议支持：** **AnyTLS**。
 * **稳定性：** **现在很少被攻击**，**稳定性不错**。
 * **运营：** **不在 TG 宣传**，低调运营，**质量不错**。
 
