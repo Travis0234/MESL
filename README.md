@@ -12,7 +12,6 @@
 * **官方名称：** MESL
 * **官网：** [MESL - 官方注册](https://getmesl.com/#/register?code=zGyn2CCE)
 * **邀请码：** [使用邀请码注册MESL机场](https://go.travisbreaker34.dpdns.org/mesl)
-* **备用链接：** [MESL - 官网注册](https://getmesl.com/#/register?code=zGyn2CCE)
 * **行业地位：** **专线接入**，**高端**定位，**不在 TG 宣传**，**质量不错**，**现在很少被攻击**，**稳定性不错**。
 * 🎁 最新优惠码与测速见博客评测：[MESL 高端专线机场](https://travisblog.qzz.io/article/mesl-review)
 
@@ -33,7 +32,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册 MESL 账号](https://getmesl.com/#/register?code=zGyn2CCE)**
+1. **[点击这里注册 MESL 账号](https://go.travisbreaker34.dpdns.org/mesl)**
 2. 根据您的设备下载对应客户端（Clash / Surge 等）。
 3. 导入订阅链接，享受顶级专线体验！
 
