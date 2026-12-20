@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** MESL
-* **官网：** [MESL](https://getmesl.com/#/register?code=zGyn2CCE)
-* **备用链接：** [MESL 备用](https://in.mesl.cloud/#/register?code=zGyn2CCE)
-* **我的邀请码：** [https://getmesl.com/#/register?code=zGyn2CCE](https://getmesl.com/#/register?code=zGyn2CCE)
+* **官网：** [官网](https://getmesl.com/#/register?code=zGyn2CCE)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/mesl)
+* **备用链接：** [备用链接](https://getmesl.com/#/register?code=zGyn2CCE)
 * **行业地位：** **专线接入**，**高端**定位，**不在 TG 宣传**，**质量不错**，**现在很少被攻击**，**稳定性不错**。
 * 🎁 最新优惠码与测速见博客评测：[MESL 高端专线机场](https://travisblog.qzz.io/article/mesl-review)
 
